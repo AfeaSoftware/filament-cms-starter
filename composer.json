@@ -2,7 +2,7 @@
     "name": "afea/filament-cms-starter",
     "description": "Meta package for the Afea Filament CMS package ecosystem: aggregates every module and ships an interactive Laravel Prompts installer.",
     "type": "library",
-    "license": "proprietary",
+    "license": "MIT",
     "keywords": [
         "afea",
         "laravel",
